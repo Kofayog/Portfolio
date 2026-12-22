@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vasyl Zaritskyi — Gameplay Programmer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">Vasyl Zaritskyi <span>Senior Gameplay Programmer</span></div>
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#earlier">Earlier</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">Portfolio</p>
+      <p class="lead">Gameplay programmer with 8+ years of Unity experience on mobile, VR, and PC projects, plus Unreal Engine 5 experience. Selected public work is below.</p>
+      <div class="meta">
+        <span class="chip">Unity</span>
+        <span class="chip">Unreal Engine 5</span>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Selected work</h2>
+
+      <button class="case" type="button" data-project="poliada-tactical">
+        <img src="assets/poliada-tactical.jpg" alt="Poliada Tactical hex-grid battle" />
+        <div class="case-body">
+          <h3>Poliada Tactical</h3>
+          <p class="sub">Turn-based tactical RPG · Mobile · Poliada · April 2024 – January 2026</p>
+          <p>Tactical RPG with hex-grid combat. Players command units with unique abilities, navigate strategic terrain, and battle through a campaign with RPG progression, equipment systems, and loot.</p>
+          <ul>
+            <li>Hex-grid combat with A* pathfinding and terrain awareness</li>
+            <li>Modular ability system with effects, conditions, and triggers</li>
+            <li>Inventory, equipment, and custom battle editor tools</li>
+          </ul>
+          <span class="hint">View details</span>
+        </div>
+      </button>
+
+      <button class="case" type="button" data-project="snake-rush">
+        <img src="assets/snake-rush.jpg" alt="Snake Rush battlefield" />
+        <div class="case-body">
+          <h3>Snake Rush</h3>
+          <p class="sub">Strategy action · WebGL · Poliada · April 2025 – June 2025</p>
+          <p>Strategy action game with snake-based combat. Players command a growing army of followers, navigate grid-based battlefields, and eliminate enemy towers.</p>
+          <ul>
+            <li>Reworked movement, camera, and grid generation</li>
+            <li>Touch controls, abilities, and unit animation states</li>
+            <li>REST backend for purchases, unlocks, and progress</li>
+          </ul>
+          <span class="hint">View details</span>
+        </div>
+      </button>
+
+      <button class="case" type="button" data-project="expansion-vr">
+        <img src="assets/expansion-vr.jpg" alt="Expansion VR lobby" />
+        <div class="case-body">
+          <h3>Expansion VR</h3>
+          <p class="sub">Multiplayer VR RTS · Quest &amp; Steam · Plazma Studio · March 2022 – February 2024</p>
+          <p>Real-time strategy with indirect unit control. Players build custom armies and battle in PvP or PvE across floating battlefields in VR.</p>
+          <ul>
+            <li>Core gameplay systems and match logic</li>
+            <li>Multiplayer networking and VR UI</li>
+            <li>Steam, Meta Quest, and analytics SDKs</li>
+          </ul>
+          <span class="hint">View details</span>
+        </div>
+      </button>
+    </section>
+
+    <section id="earlier">
+      <h2>Earlier work</h2>
+      <div class="earlier">
+        <button class="card" type="button" data-project="mobile-action-rpg">
+          <img src="assets/mobile-action-rpg-combat.jpg" alt="Mobile Action RPG combat" />
+          <div>
+            <h3>Mobile Action RPG</h3>
+            <p>Freelance · 2020–2022</p>
+            <span class="hint">View details</span>
+          </div>
+        </button>
+        <button class="card" type="button" data-project="quizworld">
+          <img src="assets/quizworld-quiz.jpg" alt="QuizWorld quiz screen" class="portrait" />
+          <div>
+            <h3>QuizWorld</h3>
+            <p>Vectior · 2018</p>
+            <span class="hint">View details</span>
+          </div>
+        </button>
+        <button class="card" type="button" data-project="octagon">
+          <img src="assets/octagon.jpg" alt="Octagon runner" class="portrait" />
+          <div>
+            <h3>Octagon</h3>
+            <p>Vectior · 2018</p>
+            <span class="hint">View details</span>
+          </div>
+        </button>
+        <button class="card" type="button" data-project="oil-rig-simulator">
+          <img src="assets/oil-rig-simulator.jpg" alt="Oil Rig Simulator stand" />
+          <div>
+            <h3>Oil Rig Simulator</h3>
+            <p>Freelance · 2017–2018</p>
+            <span class="hint">View details</span>
+          </div>
+        </button>
+        <button class="card" type="button" data-project="ptur">
+          <img src="assets/ptur.jpg" alt="PTUR launcher" />
+          <div>
+            <h3>PTUR</h3>
+            <p>Training app · 2017</p>
+            <span class="hint">View details</span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <a href="mailto:oardwoodgames@gmail.com">oardwoodgames@gmail.com</a>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/vasylzaritskyi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </footer>
+  </main>
+
+  <template id="detail-poliada-tactical">
+    <h3 id="dialog-title">Poliada Tactical</h3>
+    <p class="sub">Turn-Based Tactical Strategy · Mobile (iOS/Android) · Senior Unity Developer · April 2024 – January 2026 · Poliada</p>
+    <div class="gallery">
+      <img src="assets/poliada-tactical.jpg" alt="Poliada Tactical hex-grid battle" />
+      <button class="video-thumb" type="button" data-video-type="drive" data-video-id="1d-VVs60HqXZl0svNZ6ST3JRRRjjrSMPw" aria-label="Play Poliada Tactical video">
+        <img src="assets/poliada-tactical-video.jpg" alt="" class="portrait" />
+        <span class="play">Play video</span>
+      </button>
+    </div>
+    <h4>About</h4>
+    <p>Tactical RPG with hex-grid combat. Players command units with unique abilities, navigate strategic terrain, and battle through a campaign with RPG progression, equipment systems, and loot.</p>
+    <h4>My contributions</h4>
+    <ul>
+      <li>Designed systems architecture</li>
+      <li>Built hex-grid combat system with A* pathfinding and terrain awareness</li>
+      <li>Developed modular ability system (with effects, conditions, triggers)</li>
+      <li>Implemented AI behaviours using behavior tree for npc logic</li>
+      <li>Created unit management with stats, damage types and equipment</li>
+      <li>Built adaptive UI</li>
+      <li>Developed inventory system with equipment, augments and upgrades</li>
+      <li>Created custom editor tools for battle configuration and workflow automation</li>
+      <li>Integrated Houdini Engine (Unity side) for procedural content generation</li>
+    </ul>
+    <div class="links">
+      <a href="https://poliada.org/en/games/poliada-tactical" target="_blank" rel="noopener noreferrer">Project page</a>
+      <a href="https://play.google.com/store/apps/details?id=com.Poliada.TacticalTest&amp;hl=uk" target="_blank" rel="noopener noreferrer">Google Play</a>
+    </div>
+  </template>
+
+  <template id="detail-snake-rush">
+    <h3 id="dialog-title">Snake Rush</h3>
+    <p class="sub">Strategy action · WebGL · Senior Unity Developer · April 2025 – June 2025 · Poliada</p>
+    <div class="gallery">
+      <img src="assets/snake-rush.jpg" alt="Snake Rush battlefield" />
+      <button class="video-thumb" type="button" data-video-type="drive" data-video-id="1knw6DV0v74Big3y_XLKoRzsyO25zOlTY" aria-label="Play Snake Rush video">
+        <img src="assets/snake-rush-video.jpg" alt="" />
+        <span class="play">Play video</span>
+      </button>
+    </div>
+    <h4>About</h4>
+    <p>Strategy action game with snake-based combat. Players command a growing army of followers, navigate grid-based battlefields, and eliminate enemy towers through tactical movement, power-ups, and unit collection mechanics.</p>
+    <h4>My contributions</h4>
+    <ul>
+      <li>Reworked movement system and camera controls for smoother gameplay</li>
+      <li>Reworked map grid generation system</li>
+      <li>Reworked NPC behavior and enemy logic</li>
+      <li>Implemented custom input handling for touch controls and virtual joysticks</li>
+      <li>Implemented modular ability system for handling effects from abilities and power-ups</li>
+      <li>Built animation logic and state management for units</li>
+      <li>Integrated REST API backend for purchases, unlocks, and player progress</li>
+      <li>Setup UI screens and interface elements</li>
+    </ul>
+  </template>
+
+  <template id="detail-expansion-vr">
+    <h3 id="dialog-title">Expansion VR</h3>
+    <p class="sub">Multiplayer VR Real-Time Strategy · Meta Quest &amp; Steam · Senior Unity Developer · March 2022 – February 2024 · Plazma Studio</p>
+    <div class="gallery triple">
+      <img src="assets/expansion-vr.jpg" alt="Expansion VR lobby" />
+      <button class="video-thumb" type="button" data-video-type="drive" data-video-id="1fuS58lhsLNCfXJtW-bPAy-lkiWRceNjk" aria-label="Play Expansion VR video">
+        <img src="assets/expansion-vr-video-1.jpg" alt="" />
+        <span class="play">Play video</span>
+      </button>
+      <button class="video-thumb" type="button" data-video-type="drive" data-video-id="1YwT0cHbUJWjVK_U5ZMgyuxwNmWim6h2U" aria-label="Play Expansion VR second video">
+        <img src="assets/expansion-vr-video-2.jpg" alt="" />
+        <span class="play">Play video</span>
+      </button>
+    </div>
+    <h4>About</h4>
+    <p>Real-time strategy with indirect unit control. Players build custom armies and battle in PvP or PvE across floating battlefields in VR.</p>
+    <h4>My contributions</h4>
+    <ul>
+      <li>Developed core gameplay mechanics and game systems</li>
+      <li>Implemented multiplayer networking and match logic</li>
+      <li>Built VR UI/UX for intuitive player interactions</li>
+      <li>Created custom editor tools for content pipeline</li>
+      <li>Integrated platform SDKs (Steam, Meta Quest, Analytics)</li>
+    </ul>
+    <div class="links">
+      <a href="https://store.steampowered.com/app/2669520/Expansion_VR/" target="_blank" rel="noopener noreferrer">Steam</a>
+      <a href="https://www.meta.com/experiences/5803116093043612/" target="_blank" rel="noopener noreferrer">Meta Store</a>
+    </div>
+  </template>
+
+  <template id="detail-mobile-action-rpg">
+    <h3 id="dialog-title">Mobile Action RPG</h3>
+    <p class="sub">Single-Player Action RPG with Clicker Mechanics · Mobile · Unity Developer (Freelance) · October 2020 – February 2022 · Startup</p>
+    <div class="gallery">
+      <img src="assets/mobile-action-rpg-combat.jpg" alt="Mobile Action RPG combat" />
+      <button class="video-thumb" type="button" data-video-type="drive" data-video-id="10Abwevd92Hq1yfC_uz0VUUSQ7WyA_bc-" aria-label="Play Mobile Action RPG video">
+        <img src="assets/mobile-action-rpg-video.jpg" alt="" />
+        <span class="play">Play video</span>
+      </button>
+      <img src="assets/mobile-action-rpg-inventory.jpg" alt="Mobile Action RPG inventory" />
+      <img src="assets/mobile-action-rpg-map.jpg" alt="Mobile Action RPG world map" />
+    </div>
+    <h4>About</h4>
+    <p>Single-player action RPG blending clicker mechanics with traditional combat. Players fight enemies and bosses, loot gear, and complete quests in a progression-driven adventure.</p>
+    <h4>My contributions</h4>
+    <ul>
+      <li>Designed and built core game systems architecture</li>
+      <li>Developed custom gameplay ability system with modular effects</li>
+      <li>Implemented AI behaviors using behavior trees (enemies &amp; bosses)</li>
+      <li>Created adaptive UI/UX scaling across devices</li>
+      <li>Built custom editor tools for content authoring and workflow automation</li>
+    </ul>
+  </template>
+
+  <template id="detail-quizworld">
+    <h3 id="dialog-title">QuizWorld</h3>
+    <p class="sub">Mobile Quiz Game · Android · Junior Unity Developer · November 2018 – December 2018 · Vectior</p>
+    <div class="gallery portraits">
+      <img src="assets/quizworld-quiz.jpg" alt="QuizWorld quiz screen" class="portrait" />
+      <img src="assets/quizworld-reward.jpg" alt="QuizWorld daily reward" class="portrait" />
+      <img src="assets/quizworld-map.jpg" alt="QuizWorld level map" class="portrait" />
+    </div>
+    <h4>About</h4>
+    <p>Quiz game with level progression, daily rewards, and unlockable content.</p>
+    <h4>My contributions</h4>
+    <ul>
+      <li>Implemented core quiz mechanics and progression systems</li>
+      <li>Integrated analytics and in-app purchases (IAP)</li>
+      <li>Built and deployed to Google Play Store</li>
+      <li>Collaborated in small agile team</li>
+    </ul>
+  </template>
+
+  <template id="detail-octagon">
+    <h3 id="dialog-title">Octagon</h3>
+    <p class="sub">Endless arcade runner · Android · Junior Unity Developer · August 2018 – October 2018 · Vectior</p>
+    <div class="gallery portraits pair">
+      <img src="assets/octagon.jpg" alt="Octagon runner" class="portrait" />
+      <button class="video-thumb" type="button" data-video-type="drive" data-video-id="1tpZ4aMjNJADfvrfPE_FHwkz2NymjtSBY" aria-label="Play Octagon video">
+        <img src="assets/octagon-video.jpg" alt="" class="portrait" />
+        <span class="play">Play video</span>
+      </button>
+    </div>
+    <h4>About</h4>
+    <p>Endless arcade runner where players dodge obstacles and compete for high scores.</p>
+    <h4>My contributions</h4>
+    <ul>
+      <li>Implemented core gameplay mechanics and obstacle systems</li>
+      <li>Integrated analytics and in-app purchases (IAP)</li>
+      <li>Built and deployed to Google Play Store</li>
+      <li>Collaborated in small agile team</li>
+    </ul>
+  </template>
+
+  <template id="detail-oil-rig-simulator">
+    <h3 id="dialog-title">Oil Rig Simulator</h3>
+    <p class="sub">Industrial Visualization Application · Multi-Display PC · Junior Unity Developer (Freelance) · April 2017 – January 2018 · Drilling Systems</p>
+    <div class="gallery">
+      <img src="assets/oil-rig-simulator.jpg" alt="Oil Rig Simulator stand" />
+      <button class="video-thumb" type="button" data-video-type="drive" data-video-id="1-Uzxe-yMLZ7TeILYITC-fD3_HySQp9FJ" aria-label="Play Oil Rig Simulator video">
+        <img src="assets/oil-rig-simulator-video.jpg" alt="" class="portrait" />
+        <span class="play">Play video</span>
+      </button>
+    </div>
+    <h4>About</h4>
+    <p>Interactive industrial application demonstrating oil rig operations. Deployed across 3 physical stands, each with triple-screen displays, touchscreen UI, and joystick controls.</p>
+    <h4>My contributions</h4>
+    <ul>
+      <li>Optimized 3D assets for multi-screen rendering</li>
+      <li>Implemented physics simulations and operational scenarios</li>
+      <li>Developed visual effects for rig processes</li>
+      <li>Configured multi-display output and custom input (touchscreen, joystick)</li>
+    </ul>
+  </template>
+
+  <template id="detail-ptur">
+    <h3 id="dialog-title">PTUR</h3>
+    <p class="sub">Military Training Application · Mobile + Custom Hardware · Junior Unity Developer · March 2017 – July 2017</p>
+    <div class="gallery">
+      <img src="assets/ptur.jpg" alt="PTUR launcher" />
+      <button class="video-thumb" type="button" data-video-type="drive" data-video-id="12M20XtzZC5ZH8Hb3UBj7MpKwuzZZNemc" aria-label="Play PTUR video">
+        <img src="assets/ptur-video.jpg" alt="" />
+        <span class="play">Play video</span>
+      </button>
+    </div>
+    <h4>About</h4>
+    <p>Functional anti-tank guided missile training simulator for military use. Deployed on mobile device connected to physical launcher model with integrated input controls.</p>
+    <h4>My contributions</h4>
+    <ul>
+      <li>Integrated custom hardware input API from launcher device</li>
+      <li>Prepared and configured 3D assets for mobile performance</li>
+      <li>Developed core simulator logic and physics</li>
+    </ul>
+  </template>
+
+  <div class="overlay" id="project-overlay" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+      <button class="close" type="button" id="overlay-close" aria-label="Close">×</button>
+      <div id="overlay-content"></div>
+    </div>
+  </div>
+
+  <div class="overlay video-layer" id="video-overlay" hidden>
+    <div class="video-dialog" role="dialog" aria-modal="true" aria-label="Project video">
+      <button class="close" type="button" id="video-close" aria-label="Close video">×</button>
+      <iframe id="video-frame" title="Project video" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

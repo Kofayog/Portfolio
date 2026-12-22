@@ -1,0 +1,147 @@
+:root {
+  --bg: #0c0d10;
+  --bg-2: #14161c;
+  --line: #2a2e38;
+  --text: #ece8df;
+  --muted: #9aa0ab;
+  --accent: #d7b36a;
+  --chip: #1c2029;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); }
+body { font-family: "Segoe UI", system-ui, sans-serif; line-height: 1.5; }
+a { color: var(--accent); text-decoration: none; }
+button { font: inherit; }
+.wrap { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+header {
+  position: sticky; top: 0; z-index: 5;
+  background: rgba(12,13,16,.92);
+  border-bottom: 1px solid var(--line);
+}
+.nav { display: flex; justify-content: space-between; align-items: center; min-height: 68px; gap: 24px; }
+.brand { font-weight: 650; }
+.brand span { color: var(--muted); font-weight: 450; margin-left: 10px; }
+nav { display: flex; gap: 18px; font-size: 14px; }
+.hero { padding: 72px 0 40px; }
+.kicker { color: var(--accent); font-size: 13px; letter-spacing: .16em; text-transform: uppercase; }
+h1 { font-size: 52px; line-height: 1.05; margin: 12px 0 16px; }
+.lead { max-width: 640px; color: var(--muted); font-size: 18px; }
+.meta, .links { display: flex; gap: 10px; flex-wrap: wrap; }
+.chip {
+  background: var(--chip); border: 1px solid var(--line);
+  border-radius: 999px; padding: 6px 12px; font-size: 13px; color: var(--muted);
+}
+section { padding: 28px 0 12px; }
+h2 { font-size: 14px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.case {
+  display: grid; grid-template-columns: 1.15fr .85fr; gap: 28px;
+  width: 100%; padding: 0; text-align: left; color: inherit; cursor: pointer;
+  background: var(--bg-2); border: 1px solid var(--line); border-radius: 18px;
+  overflow: hidden; margin-bottom: 22px;
+}
+.case:hover, .case:focus-visible { border-color: var(--accent); outline: none; }
+.case img { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 280px; }
+.case-body { padding: 28px 28px 28px 0; }
+.case h3, .dialog h3 { margin: 0 0 8px; font-size: 28px; }
+.case .hint { margin-top: 16px; }
+.sub { color: var(--muted); }
+ul { padding-left: 18px; }
+.earlier { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.card {
+  display: block; width: 100%; padding: 0; text-align: left; color: inherit;
+  background: var(--bg-2); border: 1px solid var(--line); border-radius: 14px;
+  overflow: hidden; cursor: pointer;
+}
+.card:hover, .card:focus-visible { border-color: var(--accent); outline: none; }
+.card img { width: 100%; height: 140px; object-fit: cover; display: block; }
+.card img.portrait {
+  height: 220px;
+  object-fit: contain;
+  background: #0b0c10;
+}
+.card div { padding: 12px 14px 16px; }
+.card h3 { margin: 0 0 4px; font-size: 16px; }
+.card p { margin: 0; color: var(--muted); font-size: 13px; }
+.hint { display: block; margin-top: 8px; color: var(--accent); font-size: 12px; }
+footer {
+  margin-top: 48px; border-top: 1px solid var(--line); padding: 24px 0 40px;
+  color: var(--muted); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+}
+.overlay {
+  position: fixed; inset: 0; z-index: 20; background: rgba(6,7,9,.72);
+  display: none; align-items: center; justify-content: center; padding: 24px;
+}
+.overlay.open { display: flex; }
+.dialog {
+  width: min(920px, 100%); max-height: min(86vh, 820px); overflow: auto;
+  background: var(--bg-2); border: 1px solid var(--line); border-radius: 18px;
+  padding: 22px 24px 26px; position: relative;
+}
+.close {
+  position: absolute; top: 16px; right: 16px;
+  background: var(--chip); color: var(--text); border: 1px solid var(--line);
+  border-radius: 999px; width: 36px; height: 36px; cursor: pointer;
+}
+.gallery { display: grid; grid-template-columns: 1.4fr .8fr; gap: 10px; margin: 16px 0; }
+.gallery img { width: 100%; height: 220px; object-fit: cover; border-radius: 12px; }
+.gallery.single { grid-template-columns: 1fr; }
+.gallery.single img { height: 280px; }
+.gallery.triple { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.gallery.portraits { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+.gallery.portraits.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.gallery img.portrait {
+  height: auto;
+  object-fit: contain;
+  background: #0b0c10;
+}
+.video-thumb {
+  position: relative; display: block; width: 100%; padding: 0; border: 0;
+  background: #000; border-radius: 12px; overflow: hidden; cursor: pointer;
+}
+.gallery .video-thumb img,
+.video-thumb img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  background: #000;
+}
+.video-thumb img.portrait {
+  height: 220px;
+  object-fit: cover;
+}
+.gallery.portraits.pair .video-thumb img,
+.gallery.portraits.pair .video-thumb img.portrait {
+  height: auto;
+  object-fit: contain;
+}
+.video-thumb .play {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  background: rgba(6,7,9,.45); color: var(--text); font-size: 14px; letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.video-layer { z-index: 30; }
+.video-dialog {
+  width: min(960px, 100%); background: #000; border: 1px solid var(--line);
+  border-radius: 18px; padding: 48px 16px 16px; position: relative;
+}
+.video-dialog iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; background: #000; }
+.dialog h4 { margin: 16px 0 8px; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+@media (max-width: 860px) {
+  .wrap { width: min(1120px, calc(100% - 28px)); }
+  .nav { align-items: flex-start; padding: 14px 0; }
+  .brand span { display: block; margin: 2px 0 0; }
+  h1 { font-size: 36px; }
+  .hero { padding: 40px 0 24px; }
+  .case { grid-template-columns: 1fr; }
+  .case img { min-height: 200px; max-height: 240px; }
+  .case-body { padding: 18px; }
+  .earlier { grid-template-columns: 1fr 1fr; }
+  .gallery, .gallery.single, .gallery.triple { grid-template-columns: 1fr; }
+  .gallery img, .gallery.single img { height: 180px; }
+  .gallery .video-thumb img, .video-thumb img, .video-thumb img.portrait { height: 180px; object-fit: cover; }
+  .gallery.portraits { grid-template-columns: 1fr 1fr; }
+  .gallery.portraits.pair { grid-template-columns: 1fr; }
+  .gallery img.portrait, .gallery.portraits.pair .video-thumb img, .gallery.portraits.pair .video-thumb img.portrait { height: auto; object-fit: contain; }
+  .card img.portrait { height: 200px; }
+}
